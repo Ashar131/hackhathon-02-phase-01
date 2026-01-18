@@ -1,55 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial constitution)
+- Added sections: All principles and governance sections
+- Templates requiring updates: N/A (new project)
+- Follow-up TODOs: None
+-->
+
+# Todo CLI Constitution
+
+## Project Purpose
+The Todo CLI application exists to provide a simple, efficient command-line interface for managing personal tasks and toplevel items during hackathon development. Success is defined by implementing all core features within the hackathon timeframe with clean, maintainable code that follows spec-driven development principles.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Scope & Constraints
+The application MUST operate with in-memory task storage only, with no external persistence to files or databases. The application MUST be a command-line interface only, with no GUI components. Implementation MUST prefer Python standard library modules over external dependencies, using UV as the package manager.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Core Features (Non-Negotiable)
+The application MUST implement these five core features: (1) Add task with title and description, (2) List tasks with status indicators, (3) Update existing tasks, (4) Delete tasks, and (5) Mark tasks as complete/incomplete. These features form the minimal viable product for hackathon success.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Architectural Principles
+The codebase MUST follow separation of concerns with clear boundaries between CLI interface, business logic, and data models. Each module and class MUST follow the single responsibility principle. The project structure MUST be modular with distinct components for CLI handling, task management, and data models to ensure maintainability and testability.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Spec-Driven Development Rules
+No code implementation is permitted without an approved spec document. All changes to functionality MUST be reflected in spec history before implementation. Specs MUST be incremental and versioned, with each feature tracked through its own spec document to maintain clear development history.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### AI Collaboration Rules
+Claude Code MUST follow this Constitution strictly without deviation. Claude MUST NOT introduce features or functionality outside the approved specifications. Claude MUST prefer clarity and readability over clever or complex implementations, ensuring code remains maintainable and understandable.
 
-### [PRINCIPLE_6_NAME]
+### Code Quality Standards
+All Python code MUST be readable and maintainable with appropriate type hints where beneficial for clarity. Naming conventions MUST be meaningful and consistent across the codebase. The codebase MUST NOT contain dead or unused code, with all functions and classes serving a clear purpose in the application's functionality.
 
+## Testing & Validation
+Manual CLI validation is acceptable for the hackathon timeline. Each feature MUST be verifiable via CLI commands to ensure proper functionality. Automated testing is encouraged where time permits, but manual verification through CLI commands is the minimum requirement for feature validation.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Deliverables Enforcement
+The Constitution file MUST exist at the repository root to establish development guidelines. The specs/history folder MUST be maintained to track feature development and changes. README.md and CLAUDE.md files are mandatory documentation that must be present and up-to-date.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution establishes the non-negotiable principles and constraints for the Todo CLI project. All development activities MUST comply with these principles. Amendments to this Constitution require explicit approval and must be documented with clear justification for the change. The development team is responsible for ensuring all code submissions align with these principles.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-06 | **Last Amended**: 2026-01-06
